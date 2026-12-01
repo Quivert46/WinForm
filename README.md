@@ -94,3 +94,24 @@
 ##
 <img width="1342" height="965" alt="image" src="https://github.com/user-attachments/assets/9e25daf1-b912-42c0-ba67-5c98327d27a1" />
 
+# Bai 6.1
+##
+<img width="852" height="497" alt="image" src="https://github.com/user-attachments/assets/f58792dd-46e4-471e-8ff6-d56da350a834" />
+Trước khi thanh toán
+<img width="855" height="501" alt="image" src="https://github.com/user-attachments/assets/cd6f42f8-3c18-462c-930a-187d06ca0f37" />
+Sau khi thanh toán
+<img width="856" height="497" alt="image" src="https://github.com/user-attachments/assets/55ab89e0-d985-41ac-b00d-b30ab74c4185" />
+<img width="855" height="586" alt="image" src="https://github.com/user-attachments/assets/679e9cd4-3579-4c4c-9291-79c1dc8d1533" />
+
+# Bai 6.2
+##
+<img width="851" height="642" alt="image" src="https://github.com/user-attachments/assets/2f88fddd-6a31-45c1-946a-8d878de54461" />
+<img width="852" height="642" alt="image" src="https://github.com/user-attachments/assets/f05bfa2d-cd88-44e9-a350-46e5194c6488" />
+<img width="841" height="642" alt="image" src="https://github.com/user-attachments/assets/051d9abf-dccc-4a9c-9e7c-242517ffe1d1" />
+
+
+
+
+
+
+
